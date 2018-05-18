@@ -51,14 +51,10 @@
 <p><a href="http://j99.214g.gq/j9/?id=11" rel="nofollow">看中国</a></p>
 <p><a href="http://j99.214g.gq/j9/?id=16" rel="nofollow">禁书网</a></p>
 <a href="https://cloud.githubusercontent.com/assets/11880933/13434984/f430fae2-e012-11e5-814f-c2df1e82b247.jpg" rel="nofollow"><img src="https://cloud.githubusercontent.com/assets/11880933/13434984/f430fae2-e012-11e5-814f-c2df1e82b247.jpg" style="max-width:100%;"></a>
-  
-  
-    网门<br>
+网门<br>
       免翻墙，一键浏览全球精粹资源<br>
       头条，影视，音乐，书刊，直播<br>
       安全，稳定，高速，及时，便利<br>
-    
-  
     请尝试不同入口，进入动态网址<br>      
       <a href="https://s3.us-east-2.amazonaws.com/ogateh/show.htm?from=852" rel="nofollow">入口</a>
       <a href="https://s3.eu-west-2.amazonaws.com/ogatel/show.htm?from=852" rel="nofollow">入口</a>
