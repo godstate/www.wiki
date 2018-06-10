@@ -1,5 +1,5 @@
 
-<p>打开下面链接看国内看不到的新闻。如果页面"error"出错，刷新一下。</p>
+<p>如果页面"error"出错，刷新一下。</p>
 <p>可向 <strong>fr45tr@gmail.com</strong> 发信索取用于推广的网址。</p>
 <br>
 <p><strong>简易网址</strong></p>
